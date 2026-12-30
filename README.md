@@ -1,1 +1,0 @@
-# telegraam-carousel-bot
